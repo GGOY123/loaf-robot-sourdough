@@ -6,18 +6,19 @@
 
 One picture of a tiny, earnest kitchen robot dusted in flour,
 proudly hoisting a hilariously lopsided sourdough loaf that sags
-and slides off its board: one glowing eye squinting with pride, a
-flour handprint on its face, a flour cloud bursting behind it in a
-warm, cosy kitchen.
+and droops off its board: one glowing eye squinting with pride, a
+flour cloud bursting behind it in a warm, cosy kitchen, sculpted
+in a handmade claymation style.
 
 ## What it does
 
 `main.py` validates `entry.png` (1024x1024 JPEG, under the 1 MiB
 cap) and copies it to `/output/entry.png`. Four composition
-families were generated and scored blind; the submitted hybrid
-keeps the front-facing winking character of the hero-hoist family
-with the counterweight lean and sagging loaf of the sliding-lean
-family, and won three independent scorings against both parents.
+families were generated and scored blind. The first entry (a
+front-facing winking hybrid) measured 75.75th percentile in blind
+round 1; this claymation replacement beat that measured entry in
+three independent scorings and was submitted for blind round 2,
+with the first entry kept as backup.
 
 ## Run it
 
